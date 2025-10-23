@@ -56,8 +56,8 @@ This is a simple chat application that uses Google's Gemini AI model to maintain
 
 ## Files
 
-- `chat-with-history.py`: Main chat application with conversation history
-- `gemini-test.py`: Simple test script for the Gemini API
+- `chat_with_history.py`: Main chat application with conversation history
+- `gemini_test.py`: Simple test script for the Gemini API
 
 ## Note
 
